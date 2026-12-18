@@ -3,7 +3,7 @@
  * Plugin Name:       Unique Upload Filenames for OffloadForge
  * Plugin URI:        https://github.com/gunjanjaswal/Wordpress-Unique-Upload
  * Description:       Companion add-on for OffloadForge - Cloud Media Offload. Gives every uploaded file a globally unique name so two uploads that share a filename can never overwrite each other on your cloud bucket. OffloadForge removes the local copy after offloading, which leaves WordPress's built-in duplicate check blind; this closes that gap. Also works alongside any other offload or CDN plugin.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 5.0
  * Requires PHP:      7.0
  * Author:            Gunjan Jaswal

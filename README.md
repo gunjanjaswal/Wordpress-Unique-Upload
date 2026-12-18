@@ -9,7 +9,7 @@
 [![WordPress](https://img.shields.io/badge/WordPress-5.0%2B-21759B?logo=wordpress&logoColor=white)](https://wordpress.org/)
 [![PHP](https://img.shields.io/badge/PHP-7.0%2B-777BB4?logo=php&logoColor=white)](https://www.php.net/)
 [![License](https://img.shields.io/badge/License-GPLv2%2B-green.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
-[![Version](https://img.shields.io/badge/Version-1.0.0-blue.svg)](https://github.com/gunjanjaswal/Wordpress-Unique-Upload/releases)
+[![Version](https://img.shields.io/badge/Version-1.0.1-blue.svg)](https://github.com/gunjanjaswal/Wordpress-Unique-Upload/releases)
 [![Add-on for OffloadForge](https://img.shields.io/badge/Add--on%20for-OffloadForge-FF6B6B.svg)](https://wordpress.org/plugins/g33ki-cloud-storage-for-media-library/)
 [![Zero config](https://img.shields.io/badge/Setup-Zero%20config-success.svg)](#installation)
 
@@ -186,6 +186,9 @@ Upload 2:  photo.jpg   ->  bucket: /uploads/2026/10/photo-261019-7b2e14.jpg   (s
 ---
 
 ## Changelog
+
+### 1.0.1
+- Fixed the README's table of contents: its links had a leading `-` that the headings don't have, so none of them jumped to their sections. No plugin changes.
 
 ### 1.0.0
 - First release.
