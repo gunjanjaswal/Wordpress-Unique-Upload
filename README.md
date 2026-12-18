@@ -11,7 +11,7 @@
 [![License](https://img.shields.io/badge/License-GPLv2%2B-green.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
 [![Version](https://img.shields.io/badge/Version-1.0.0-blue.svg)](https://github.com/gunjanjaswal/Wordpress-Unique-Upload/releases)
 [![Add-on for OffloadForge](https://img.shields.io/badge/Add--on%20for-OffloadForge-FF6B6B.svg)](https://wordpress.org/plugins/g33ki-cloud-storage-for-media-library/)
-[![Zero config](https://img.shields.io/badge/Setup-Zero%20config-success.svg)](#-installation)
+[![Zero config](https://img.shields.io/badge/Setup-Zero%20config-success.svg)](#installation)
 
 </div>
 
@@ -57,16 +57,16 @@ No database tables, no admin screen, no settings to get wrong. Drop it in and fo
 
 ## Table of contents
 
-- [Installation](#-installation)
-- [Compatibility](#-compatibility)
-- [Developer filters](#-developer-filters)
-- [FAQ](#-faq)
-- [Before and after](#-before-and-after)
-- [Changelog](#-changelog)
-- [Contributing](#-contributing)
-- [Support](#-support)
-- [Author](#-author)
-- [License](#-license)
+- [Installation](#installation)
+- [Compatibility](#compatibility)
+- [Developer filters](#developer-filters)
+- [FAQ](#faq)
+- [Before and after](#before-and-after)
+- [Changelog](#changelog)
+- [Contributing](#contributing)
+- [Support](#support)
+- [Author](#author)
+- [License](#license)
 
 ---
 
